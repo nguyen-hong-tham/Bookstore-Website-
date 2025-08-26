@@ -1,0 +1,69 @@
+.card
+{
+    width: 700px;
+    border: 1px solid #333;
+    padding: 20px;
+    margin: 30px;
+    box-shadow: 0px 0px 10px 2px #333;
+    .card_body
+    {
+        display: flex;
+        align-items: flex-start;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-between;
+         
+        img
+        {
+            border-radius: 20px;
+            width: 200px;
+        }
+        .desc
+        {
+           font-size: 20px;
+          margin-left: 20px;
+        }
+        .action
+        {
+            display: flex;
+            justify-content:flex-end ;
+            .read
+            {
+                padding: 10px;
+                border-radius: 30px;
+                color: aliceblue;
+                background-color: #333;
+                font-weight: bold; 
+                justify-content: space-around;
+            }
+        }
+        .title
+        {
+            font-size: 30px;
+            margin-bottom: 20px;
+            justify-content: flex-end;
+        }
+    }
+
+   .card_action
+   {
+
+    justify-content: center;
+    display: flex;
+     .nav
+     {
+        width: 50px;
+        height: 10px;
+        background:rgba( #333,0.3);
+        margin-left: 10px;
+        border-radius: 10px;
+     }
+     .nav.active
+     {
+        background:rgba( #797878,0.1 );
+     }
+   }
+   
+}
+
+
