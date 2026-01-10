@@ -164,27 +164,7 @@ bookstore-website/
 - JavaScript được bật
 - Không cần cài đặt gì thêm
 
-### Cách Chạy
 
-#### 1. Download/Clone Project
-```bash
-git clone https://github.com/nguyen-hong-tham/bookstore-website.git
-cd bookstore-website
-```
-
-#### 2. Mở Trang Chủ
-- Double-click vào file `index.html`
-- Hoặc chuột phải → Open with Browser
-
-#### 3. Truy Cập Admin Panel
-- Double-click vào file `admin.html`
-- Hoặc sau khi đăng nhập admin, click "Quản lý cửa hàng"
-
-#### 4. Dữ Liệu Mẫu
-- Dữ liệu sẽ tự động khởi tạo lần đầu tiên
-- Có sẵn 20 sách mẫu từ các danh mục
-
----
 
 ## Hệ Thống Tài Khoản
 
