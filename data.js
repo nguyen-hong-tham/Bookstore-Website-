@@ -724,6 +724,13 @@ function createAdminAccount() {
     let accounts = localStorage.getItem("accounts");
     if (!accounts) {
         accounts = [];
+    } else {
+        accounts = JSON.parse(accounts);
+    }
+    
+    // Kiểm tra xem có admin chưa
+    let adminExists = accounts.some(acc => acc.phone === "1234567890");
+    if (!adminExists) {
         accounts.push({
             fullname: "Nguyễn Hồng Thắm",
             phone: "1234567890",
@@ -735,8 +742,9 @@ function createAdminAccount() {
             cart: [],
             userType: 1
         })
-        localStorage.setItem('accounts', JSON.stringify(accounts));
     }
+    localStorage.setItem('accounts', JSON.stringify(accounts));
 }
-window.onload = createProduct();
-window.onload = createAdminAccount();
+
+window.addEventListener('load', createProduct);
+window.addEventListener('load', createAdminAccount);

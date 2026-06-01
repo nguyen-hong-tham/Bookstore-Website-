@@ -489,6 +489,13 @@ loginButton.addEventListener('click', () => {
                 kiemtradangnhap();
                 checkAdmin();
                 updateAmount();
+                
+                // Nếu là admin thì vào trang admin.html
+                if (accounts[vitri].userType === 1) {
+                    setTimeout(() => {
+                        window.location.href = './admin.html';
+                    }, 500);
+                }
             }
         } else {
             toast({ title: 'Warning', message: 'Sai mật khẩu', type: 'warning', duration: 3000 });
