@@ -725,8 +725,8 @@ function createAdminAccount() {
     if (!accounts) {
         accounts = [];
         accounts.push({
-            fullname: "Đỗ Tấn Lộc",
-            phone: "0702173872",
+            fullname: "Nguyễn Hồng Thắm",
+            phone: "1234567890",
             password: "123456",
             address: '',
             email: '',
