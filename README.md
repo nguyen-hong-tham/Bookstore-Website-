@@ -610,35 +610,16 @@ localStorage.clear();
 
 ## Liên Hệ & Thông Tin
 
-**Developer:** Nguyễn Hồng Thắm  
-**GitHub:** [@nguyen-hong-tham](https://github.com/nguyen-hong-tham)  
-**Repository:** [Bookstore-Website](https://github.com/nguyen-hong-tham/Bookstore-Website-)  
-**Email:** nguyenhoong@example.com  
+Developer: Nguyễn Hồng Thắm
+GitHub: https://github.com/nguyen-hong-tham
+Repository: https://github.com/nguyen-hong-tham/Bookstore-Website-
+Email: nguyenhongtham27.09.2004@gmail.com
 
 ---
 
 ## License
 
 Dự án này được tạo cho mục đích học tập và thực hành kỹ năng lập trình web.
-
----
-
-## Ghi Chú Cho Nhà Tuyển Dụng
-
-Dự án này thể hiện:
-
-- Kiến thức vững chắc về JavaScript, HTML, CSS fundamentals  
-- Kỹ năng giải quyết vấn đề thông qua logic phức tạp  
-- Tư duy thiết kế - UX/UI thinking  
-- Khả năng tự học - không phụ thuộc vào framework  
-- Tinh thần hoàn thiện - chi tiết từng chức năng  
-- Code quality - code rõ ràng, dễ hiểu  
-
-Phù hợp cho vị trí:
-- Frontend Developer (Junior/Mid)
-- Web Developer
-- JavaScript Developer
-- Full-stack Developer (với backend skills)
 
 ---
 

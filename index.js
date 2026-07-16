@@ -201,7 +201,7 @@ function deleteCartItem(id, el) {
     let cartParent = el.parentNode.parentNode;
     cartParent.remove();
     let currentUser = JSON.parse(localStorage.getItem('currentuser'));
-    let vitri = currentUser.cart.findIndex(item => item.id = id)
+    let vitri = currentUser.cart.findIndex(item => item.id == id)
     currentUser.cart.splice(vitri, 1);
 
     // Nếu trống thì hiển thị giỏ hàng trống
@@ -656,8 +656,8 @@ function changePassword() {
                                 let userChange = JSON.parse(localStorage.getItem('currentuser'));
                                 let accounts = JSON.parse(localStorage.getItem('accounts'));
                                 let accountChange = accounts.find(acc => {
-                                    return acc.phone = userChange.phone;
-                                })
+                                     return acc.phone == userChange.phone;
+                                 })
                                 accountChange.password = userChange.password;
                                 localStorage.setItem('accounts', JSON.stringify(accounts));
                                 toast({ title: 'Success', message: 'Đổi mật khẩu thành công !', type: 'success', duration: 3000 });

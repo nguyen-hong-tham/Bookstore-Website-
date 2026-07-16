@@ -299,8 +299,8 @@ function xulyDathang(product) {
         toast({ title: 'Chú ý', message: 'Vui lòng chọn phương thức thanh toán !', type: 'warning', duration: 4000 });
         checkthanhtoan = true;
     }
-    if (!checkphuongthucgiaohang || !checkthongtin || !checkthanhtoan) {
-        phuongthuc = option.checked ? option.value : null;
+    if (!checkphuongthucgiaohang && !checkthongtin && !checkthanhtoan) {
+        phuongthuc = option ? option.value : null;
         let donhang = {
             id: madon,
             khachhang: currentUser.phone,

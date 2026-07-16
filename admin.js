@@ -741,8 +741,8 @@ function showUserArr(arr) {
             <td>${formatDate(account.join)}</td>
             <td>${tinhtrang}</td>
             <td class="control control-table">
-            <button class="btn-edit" id="edit-account" onclick='editAccount(${account.phone})' ><i class="fa fa-pencil"></i></button>
-            <button class="btn-delete" id="delete-account" onclick="deleteAcount(${index})"><i class="fa fa-trash"></i></button>
+            <button class="btn-edit" id="edit-account" onclick="editAccount('${account.phone}')" ><i class="fa fa-pencil"></i></button>
+            <button class="btn-delete" id="delete-account" onclick="deleteAcount('${account.phone}')"><i class="fa fa-trash"></i></button>
             </td>
         </tr>`
         })
@@ -838,7 +838,7 @@ updateAccount.addEventListener("click", (e) => {
         accounts[indexFlag].fullname = document.getElementById("fullname").value;
         accounts[indexFlag].phone = document.getElementById("phone").value;
         accounts[indexFlag].password = document.getElementById("password").value;
-        accounts[indexFlag].status = document.getElementById("user-status").checked ? true : false;
+        accounts[indexFlag].status = document.getElementById("user-status").checked ? 1 : 0;
         localStorage.setItem("accounts", JSON.stringify(accounts));
         toast({ title: 'Thành công', message: 'Thay đổi thông tin thành công !', type: 'success', duration: 3000 });
         document.querySelector(".signup").classList.remove("open");
